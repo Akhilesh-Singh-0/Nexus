@@ -67,20 +67,6 @@ Run everything in dev mode:
 
     npm run dev
 
-## Roadmap
-
-- [x] Day 1 — Monorepo, app scaffolds, Prisma connected
-- [ ] Day 2 — Data model, Clerk auth
-- [ ] Day 3 — WS server core (auth handshake, connection registry, protocol)
-- [ ] Day 4–5 — Frontend shell and chat UI
-- [ ] Day 6 — End-to-end real-time messaging
-- [ ] Day 7 — Presence and typing indicators
-- [ ] Day 8 — Pagination, read receipts
-- [ ] Day 9 — Group chats
-- [ ] Day 10 — File/image sharing
-- [ ] Day 11 — Notifications, polish
-- [ ] Day 12 — Deploy
-
 ## License
 
 MIT
