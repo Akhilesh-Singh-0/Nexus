@@ -1,6 +1,6 @@
 # Nexus
 
-A real-time chat application built to demonstrate correct distributed-systems engineering around WebSockets, connection state, and message delivery guarantees — not just a CRUD app with a socket bolted on.
+A real-time chat application built to demonstrate correct distributed-systems engineering around WebSockets, connection state, and message delivery guarantees not just a CRUD app with a socket bolted on.
 
 ## Status: Early build (Day 1 of 12)
 
